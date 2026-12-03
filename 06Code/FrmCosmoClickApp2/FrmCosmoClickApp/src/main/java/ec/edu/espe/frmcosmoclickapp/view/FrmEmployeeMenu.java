@@ -43,8 +43,8 @@ public class FrmEmployeeMenu extends javax.swing.JFrame {
         setPreferredSize(new java.awt.Dimension(676, 379));
         setResizable(false);
 
-        lblTitle.setText("OPCIONES DE EMPLEADO");
         lblTitle.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
+        lblTitle.setText("OPCIONES DE EMPLEADO");
 
         lblCustomersGroup.setText("--- Clientes y pacientes ---");
 

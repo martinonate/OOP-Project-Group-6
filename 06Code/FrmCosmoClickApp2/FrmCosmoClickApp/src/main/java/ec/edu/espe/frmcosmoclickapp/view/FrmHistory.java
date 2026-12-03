@@ -66,8 +66,8 @@ public class FrmHistory extends javax.swing.JFrame {
         setPreferredSize(new java.awt.Dimension(736, 459));
         setResizable(false);
 
-        lblTitle.setText("HISTORIAL MÉDICO");
         lblTitle.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
+        lblTitle.setText("HISTORIAL MÉDICO");
 
         lblCustomerName.setHorizontalAlignment(javax.swing.SwingConstants.RIGHT);
         lblCustomerName.setText("Cliente:");
