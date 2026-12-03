@@ -1,0 +1,24 @@
+IMAGENES DE COSMOCLICK
+======================
+Pon aquí tus fotos (PNG o JPG) con EXACTAMENTE estos nombres.
+Si un archivo no existe, la pantalla muestra un recuadro rosado con el nombre,
+así que puedes ir agregándolas poco a poco.
+
+Pantallas:
+  hero.png        -> imagen del banner de la pantalla principal
+  about.png       -> foto del emprendimiento (Conócenos)
+  location.png    -> imagen o captura del mapa (Contacto)
+
+Servicios (Productos y servicios > Servicios):
+  limpieza-facial.png, hidratacion-facial.png, piel-porcelana.png, detox-facial.png,
+  mascarilla-led.png, radiofrecuencia.png, modelado-corporal.png, cintura-perfecta.png,
+  control-celulitis.png, gluteos-firmes.png, glute-power.png, camuflaje-estrias.png,
+  revitalizacion-capilar.png, mesoterapia-capilar.png, dermapen-capilar.png,
+  exosomas-capilares.png
+
+Productos (Productos y servicios > Productos):
+  crema-hidratante.png, serum-vitamina-c.png, protector-solar.png,
+  mascarilla-purificante.png, aceite-capilar.png, crema-corporal.png
+
+Los nombres de las imagenes se definen en controller/AppController.java (loadCatalog).
+Tamaño recomendado: 600 x 400 px aprox. (se recortan para llenar el recuadro).
