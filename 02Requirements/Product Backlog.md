@@ -20,15 +20,6 @@
 
 | Requirement Identification | FR03 |
 | :--- | :--- |
-| **Requirement Name** | Notifications and reminders |
-| **Characteristics** | Notification and Reminder Management Module |
-| **Requirement Description** | The system must send automatic reminders to clients about their scheduled appointments. |
-| **Requirement Priority** | Medium |
-
-<br>
-
-| Requirement Identification | FR04 |
-| :--- | :--- |
 | **Requirement Name** | Diagnostic record |
 | **Characteristics** | Client Diagnostic Record Management Module |
 | **Requirement Description** | The system must allow cosmetologists to create and view a patient's digital clinical record, including personal information, medical and allergy history, skin type, phototype, and treatments administered. |
@@ -36,7 +27,7 @@
 
 <br>
 
-| Requirement Identification | FR05 |
+| Requirement Identification | FR04 |
 | :--- | :--- |
 | **Requirement Name** | Informational Catalog |
 | **Characteristics** | Service Catalog Management Module |
@@ -45,7 +36,7 @@
 
 <br>
 
-| Requirement Identification | FR06 |
+| Requirement Identification | FR05 |
 | :--- | :--- |
 | **Requirement Name** | Bank Transfer Payments |
 | **Characteristics** | Payment and Bank Transfer Management Module |
